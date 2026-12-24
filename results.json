@@ -1,0 +1,41 @@
+{
+  "raw_rows": 541909,
+  "clean_rows": 519794,
+  "customers": 4324,
+  "silhouette_by_number_of_segments": {
+    "3": 0.341,
+    "4": 0.339,
+    "5": 0.316,
+    "6": 0.314
+  },
+  "segments": [
+    {
+      "customers": 712,
+      "median_days_since_order": 8.0,
+      "median_orders": 10.0,
+      "revenue": 5458165.0,
+      "share_of_customers": 0.165,
+      "share_of_revenue": 0.654
+    },
+    {
+      "customers": 1688,
+      "median_days_since_order": 31.0,
+      "median_orders": 3.0,
+      "revenue": 2223090.0,
+      "share_of_customers": 0.39,
+      "share_of_revenue": 0.266
+    },
+    {
+      "customers": 1924,
+      "median_days_since_order": 153.0,
+      "median_orders": 1.0,
+      "revenue": 669599.0,
+      "share_of_customers": 0.445,
+      "share_of_revenue": 0.08
+    }
+  ],
+  "forecast_error_wape": {
+    "prophet": 0.327,
+    "repeat_last_week": 0.358
+  }
+}
